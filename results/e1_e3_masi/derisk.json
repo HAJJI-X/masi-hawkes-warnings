@@ -1,0 +1,382 @@
+{
+  "tau0.05": {
+    "buy_and_hold": {
+      "total_return": 0.47796907091817764,
+      "ann_vol": 0.1404765014605491,
+      "max_drawdown": -0.23781002778603544,
+      "sharpe": 0.8066068993061345,
+      "share_out": 0.0,
+      "switches": 0
+    },
+    "N_ens": {
+      "total_return": 0.45187183122450936,
+      "ann_vol": 0.09840911750548823,
+      "max_drawdown": -0.17000870815537872,
+      "sharpe": 1.0521194548517057,
+      "share_out": 0.23949579831932777,
+      "switches": 104,
+      "placebo_sharpe_beaten": 0.9085,
+      "placebo_drawdown_beaten": 0.844
+    },
+    "N_ens_cost10bp": {
+      "total_return": 0.3083291766177323,
+      "ann_vol": 0.0987722957480597,
+      "max_drawdown": -0.1945897756187821,
+      "sharpe": 0.7695349664796968,
+      "share_out": 0.23949579831932777,
+      "switches": 104
+    },
+    "NH_L_ens": {
+      "total_return": 0.44118726865137514,
+      "ann_vol": 0.09717888444123714,
+      "max_drawdown": -0.13414960466667325,
+      "sharpe": 1.0440803345379512,
+      "share_out": 0.24684873949579833,
+      "switches": 104,
+      "placebo_sharpe_beaten": 0.8985,
+      "placebo_drawdown_beaten": 0.983
+    },
+    "NH_L_ens_cost10bp": {
+      "total_return": 0.2987695485047368,
+      "ann_vol": 0.09740044847824658,
+      "max_drawdown": -0.14764183949437326,
+      "sharpe": 0.7590637575887352,
+      "share_out": 0.24684873949579833,
+      "switches": 104
+    },
+    "NH_LR_ens": {
+      "total_return": 0.4009826846508324,
+      "ann_vol": 0.09722428531276321,
+      "max_drawdown": -0.13312804453503657,
+      "sharpe": 0.9665779818478606,
+      "share_out": 0.2510504201680672,
+      "switches": 114,
+      "placebo_sharpe_beaten": 0.86,
+      "placebo_drawdown_beaten": 0.9875
+    },
+    "NH_LR_ens_cost10bp": {
+      "total_return": 0.2499309151471647,
+      "ann_vol": 0.09754174599218914,
+      "max_drawdown": -0.15639144873405209,
+      "sharpe": 0.6540623427130855,
+      "share_out": 0.2510504201680672,
+      "switches": 114
+    },
+    "T_ens": {
+      "total_return": 0.8022139295841919,
+      "ann_vol": 0.10678164466664937,
+      "max_drawdown": -0.12253178103351126,
+      "sharpe": 1.5137312613011706,
+      "share_out": 0.22163865546218486,
+      "switches": 202,
+      "placebo_sharpe_beaten": 0.9985,
+      "placebo_drawdown_beaten": 0.9985
+    },
+    "T_ens_cost10bp": {
+      "total_return": 0.47249294851132495,
+      "ann_vol": 0.10717467907431548,
+      "max_drawdown": -0.14424971700388634,
+      "sharpe": 1.009269412925063,
+      "share_out": 0.22163865546218486,
+      "switches": 202
+    },
+    "TH_L_ens": {
+      "total_return": 0.8415442648461549,
+      "ann_vol": 0.10203751212848311,
+      "max_drawdown": -0.09161573630333153,
+      "sharpe": 1.6352832227788054,
+      "share_out": 0.22689075630252098,
+      "switches": 176,
+      "placebo_sharpe_beaten": 1.0,
+      "placebo_drawdown_beaten": 1.0
+    },
+    "TH_L_ens_cost10bp": {
+      "total_return": 0.5443594512927621,
+      "ann_vol": 0.1022657115757379,
+      "max_drawdown": -0.10159956439570161,
+      "sharpe": 1.1760735297344147,
+      "share_out": 0.22689075630252098,
+      "switches": 176
+    },
+    "H1_ens": {
+      "total_return": 0.3412455041874709,
+      "ann_vol": 0.10147058597329763,
+      "max_drawdown": -0.16593914695212153,
+      "sharpe": 0.8166383509521355,
+      "share_out": 0.2321428571428571,
+      "switches": 68,
+      "placebo_sharpe_beaten": 0.6705,
+      "placebo_drawdown_beaten": 0.8905
+    },
+    "H1_ens_cost10bp": {
+      "total_return": 0.2530167678023778,
+      "ann_vol": 0.10163093444644916,
+      "max_drawdown": -0.18576939369978018,
+      "sharpe": 0.6382384689531597,
+      "share_out": 0.2321428571428571,
+      "switches": 68
+    },
+    "GARCH_t": {
+      "total_return": 0.026213720872426682,
+      "ann_vol": 0.10125504476276154,
+      "max_drawdown": -0.2049890310487249,
+      "sharpe": 0.11816422929205152,
+      "share_out": 0.25630252100840334,
+      "switches": 95,
+      "placebo_sharpe_beaten": 0.0145,
+      "placebo_drawdown_beaten": 0.3945
+    },
+    "GARCH_t_cost10bp": {
+      "total_return": -0.0668724843056987,
+      "ann_vol": 0.1014788259910846,
+      "max_drawdown": -0.22667163801526502,
+      "sharpe": -0.1299023157635236,
+      "share_out": 0.25630252100840334,
+      "switches": 95
+    },
+    "GJR_t": {
+      "total_return": 0.07329035482715529,
+      "ann_vol": 0.10061582430576071,
+      "max_drawdown": -0.22814657965161644,
+      "sharpe": 0.23627561018846505,
+      "share_out": 0.2542016806722689,
+      "switches": 88,
+      "placebo_sharpe_beaten": 0.0375,
+      "placebo_drawdown_beaten": 0.172
+    },
+    "GJR_t_cost10bp": {
+      "total_return": -0.01714952405078729,
+      "ann_vol": 0.10069171878487372,
+      "max_drawdown": -0.24344369444883318,
+      "sharpe": 0.004756574236491458,
+      "share_out": 0.2542016806722689,
+      "switches": 88
+    },
+    "LGBM": {
+      "total_return": 0.38728424576561804,
+      "ann_vol": 0.10479244082886223,
+      "max_drawdown": -0.14417368973667,
+      "sharpe": 0.8791975306011349,
+      "share_out": 0.23529411764705888,
+      "switches": 236,
+      "placebo_sharpe_beaten": 0.7525,
+      "placebo_drawdown_beaten": 0.973
+    },
+    "LGBM_cost10bp": {
+      "total_return": 0.09560798312124552,
+      "ann_vol": 0.1050076230995839,
+      "max_drawdown": -0.18758535255356146,
+      "sharpe": 0.28248108176847797,
+      "share_out": 0.23529411764705888,
+      "switches": 236
+    },
+    "LOGIT": {
+      "total_return": 0.5028850778432361,
+      "ann_vol": 0.0960149162885383,
+      "max_drawdown": -0.1381302553231829,
+      "sharpe": 1.171170516069751,
+      "share_out": 0.2720588235294118,
+      "switches": 200,
+      "placebo_sharpe_beaten": 0.953,
+      "placebo_drawdown_beaten": 0.9665
+    },
+    "LOGIT_cost10bp": {
+      "total_return": 0.23045774681590303,
+      "ann_vol": 0.09618518904461691,
+      "max_drawdown": -0.17115503935736032,
+      "sharpe": 0.618688419501355,
+      "share_out": 0.2720588235294118,
+      "switches": 200
+    }
+  },
+  "tau0.10": {
+    "buy_and_hold": {
+      "total_return": 0.47796907091817764,
+      "ann_vol": 0.1404765014605491,
+      "max_drawdown": -0.23781002778603544,
+      "sharpe": 0.8066068993061345,
+      "share_out": 0.0,
+      "switches": 0
+    },
+    "N_ens": {
+      "total_return": 0.46618778981970865,
+      "ann_vol": 0.09756003851554154,
+      "max_drawdown": -0.16926724723153252,
+      "sharpe": 1.0870527275654298,
+      "share_out": 0.26050420168067223,
+      "switches": 110,
+      "placebo_sharpe_beaten": 0.9235,
+      "placebo_drawdown_beaten": 0.8115
+    },
+    "N_ens_cost10bp": {
+      "total_return": 0.3133986527714874,
+      "ann_vol": 0.09778485272086794,
+      "max_drawdown": -0.1906483959503824,
+      "sharpe": 0.7867809458229696,
+      "share_out": 0.26050420168067223,
+      "switches": 110
+    },
+    "NH_L_ens": {
+      "total_return": 0.5011671161557398,
+      "ann_vol": 0.09722698285321892,
+      "max_drawdown": -0.16090872734467432,
+      "sharpe": 1.154668589580977,
+      "share_out": 0.24474789915966388,
+      "switches": 96,
+      "placebo_sharpe_beaten": 0.9515,
+      "placebo_drawdown_beaten": 0.8955
+    },
+    "NH_L_ens_cost10bp": {
+      "total_return": 0.3636057832413826,
+      "ann_vol": 0.09761895320652106,
+      "max_drawdown": -0.18741403353355301,
+      "sharpe": 0.8897163470982178,
+      "share_out": 0.24474789915966388,
+      "switches": 96
+    },
+    "NH_LR_ens": {
+      "total_return": 0.4581214964308564,
+      "ann_vol": 0.09730113583096239,
+      "max_drawdown": -0.16845324398166028,
+      "sharpe": 1.0746711682630032,
+      "share_out": 0.25,
+      "switches": 96,
+      "placebo_sharpe_beaten": 0.9185,
+      "placebo_drawdown_beaten": 0.8265
+    },
+    "NH_LR_ens_cost10bp": {
+      "total_return": 0.32447175560124664,
+      "ann_vol": 0.09775283997956087,
+      "max_drawdown": -0.19472023316018838,
+      "sharpe": 0.8097458920625288,
+      "share_out": 0.25,
+      "switches": 96
+    },
+    "T_ens": {
+      "total_return": 0.6924917494138445,
+      "ann_vol": 0.10411450477439675,
+      "max_drawdown": -0.11798031885416438,
+      "sharpe": 1.3900379405524832,
+      "share_out": 0.2279411764705882,
+      "switches": 190,
+      "placebo_sharpe_beaten": 0.995,
+      "placebo_drawdown_beaten": 0.9985
+    },
+    "T_ens_cost10bp": {
+      "total_return": 0.39958553042507616,
+      "ann_vol": 0.10438877736492193,
+      "max_drawdown": -0.14920119053258263,
+      "sharpe": 0.9045895213532459,
+      "share_out": 0.2279411764705882,
+      "switches": 190
+    },
+    "TH_L_ens": {
+      "total_return": 0.603711541016253,
+      "ann_vol": 0.1026537726237626,
+      "max_drawdown": -0.09929333912554106,
+      "sharpe": 1.2693421307008832,
+      "share_out": 0.22584033613445376,
+      "switches": 162,
+      "placebo_sharpe_beaten": 0.9875,
+      "placebo_drawdown_beaten": 1.0
+    },
+    "TH_L_ens_cost10bp": {
+      "total_return": 0.3638146818083625,
+      "ann_vol": 0.10290349602560288,
+      "max_drawdown": -0.12421484854559373,
+      "sharpe": 0.8495377601534909,
+      "share_out": 0.22584033613445376,
+      "switches": 162
+    },
+    "H1_ens": {
+      "total_return": 0.7632672444821496,
+      "ann_vol": 0.10006310429403849,
+      "max_drawdown": -0.09812183219998416,
+      "sharpe": 1.5506594325336653,
+      "share_out": 0.2016806722689075,
+      "switches": 76,
+      "placebo_sharpe_beaten": 1.0,
+      "placebo_drawdown_beaten": 1.0
+    },
+    "H1_ens_cost10bp": {
+      "total_return": 0.6341975416799173,
+      "ann_vol": 0.10021133409771513,
+      "max_drawdown": -0.10805070468376121,
+      "sharpe": 1.3476135277437276,
+      "share_out": 0.2016806722689075,
+      "switches": 76
+    },
+    "GARCH_t": {
+      "total_return": 0.022009033721219096,
+      "ann_vol": 0.10127749501183593,
+      "max_drawdown": -0.20498903104872535,
+      "sharpe": 0.1074290950888427,
+      "share_out": 0.2552521008403361,
+      "switches": 95,
+      "placebo_sharpe_beaten": 0.0105,
+      "placebo_drawdown_beaten": 0.3975
+    },
+    "GARCH_t_cost10bp": {
+      "total_return": -0.07070059198840284,
+      "ann_vol": 0.10151364736554992,
+      "max_drawdown": -0.22667163801526513,
+      "sharpe": -0.14054178479242377,
+      "share_out": 0.2552521008403361,
+      "switches": 95
+    },
+    "GJR_t": {
+      "total_return": 0.07329035482715529,
+      "ann_vol": 0.10061582430576071,
+      "max_drawdown": -0.22814657965161644,
+      "sharpe": 0.23627561018846505,
+      "share_out": 0.2542016806722689,
+      "switches": 88,
+      "placebo_sharpe_beaten": 0.0375,
+      "placebo_drawdown_beaten": 0.172
+    },
+    "GJR_t_cost10bp": {
+      "total_return": -0.01714952405078729,
+      "ann_vol": 0.10069171878487372,
+      "max_drawdown": -0.24344369444883318,
+      "sharpe": 0.004756574236491458,
+      "share_out": 0.2542016806722689,
+      "switches": 88
+    },
+    "LGBM": {
+      "total_return": 0.40526741832215674,
+      "ann_vol": 0.10893516109966454,
+      "max_drawdown": -0.14303255305432871,
+      "sharpe": 0.8812810600750994,
+      "share_out": 0.2226890756302521,
+      "switches": 220,
+      "placebo_sharpe_beaten": 0.74,
+      "placebo_drawdown_beaten": 0.981
+    },
+    "LGBM_cost10bp": {
+      "total_return": 0.12767340070172573,
+      "ann_vol": 0.10921746640870914,
+      "max_drawdown": -0.18194985473217862,
+      "sharpe": 0.34579817109459526,
+      "share_out": 0.2226890756302521,
+      "switches": 220
+    },
+    "LOGIT": {
+      "total_return": 0.48550873934026706,
+      "ann_vol": 0.09513764229348186,
+      "max_drawdown": -0.11350659512069727,
+      "sharpe": 1.1487797920398273,
+      "share_out": 0.27836134453781514,
+      "switches": 176,
+      "placebo_sharpe_beaten": 0.956,
+      "placebo_drawdown_beaten": 0.9975
+    },
+    "LOGIT_cost10bp": {
+      "total_return": 0.2457024067627036,
+      "ann_vol": 0.09544612486374943,
+      "max_drawdown": -0.15604644616945818,
+      "sharpe": 0.6569566415028227,
+      "share_out": 0.27836134453781514,
+      "switches": 176
+    }
+  }
+}

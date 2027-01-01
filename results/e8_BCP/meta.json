@@ -1,0 +1,29 @@
+{
+  "returns": "data/raw/longer_masi/zenodo_21879963/stocks/BCP.csv",
+  "n": 3235,
+  "train_end": 2264,
+  "step": 63,
+  "taus": {
+    "tau0.05": {
+      "u_L": 0.01631860445,
+      "u_R": 0.017616534899999998,
+      "event_rate_test": 0.07003089598352215,
+      "garch_crosscheck_max_abs_gap": 2.0816681711721685e-17
+    },
+    "tau0.10": {
+      "u_L": 0.011297085699999999,
+      "u_R": 0.011558022300000002,
+      "event_rate_test": 0.13182286302780638,
+      "garch_crosscheck_max_abs_gap": 4.163336342344337e-17
+    }
+  },
+  "arms": [
+    "N",
+    "NH_L",
+    "NH_LR",
+    "H1",
+    "T",
+    "TH_L"
+  ],
+  "test_start_date": "2022-06-06"
+}

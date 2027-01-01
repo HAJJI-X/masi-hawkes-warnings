@@ -1,0 +1,138 @@
+{
+ "tau0.05": {
+  "RATE": {
+   "brier": 0.08160523107857458,
+   "miscalibration": 0.002146781031889214,
+   "discrimination": 0.000991376942933983,
+   "uncertainty": 0.08044982698961935
+  },
+  "LOGIT": {
+   "brier": 0.08011135821182205,
+   "miscalibration": 0.0033174224877198094,
+   "discrimination": 0.0036558912655171028,
+   "uncertainty": 0.08044982698961935
+  },
+  "LGBM": {
+   "brier": 0.07895887619710264,
+   "miscalibration": 0.0029852825317505105,
+   "discrimination": 0.00447623332426722,
+   "uncertainty": 0.08044982698961935
+  },
+  "GARCH_t": {
+   "brier": 0.07901026908446522,
+   "miscalibration": 0.002212042645174425,
+   "discrimination": 0.0036516005503285515,
+   "uncertainty": 0.08044982698961935
+  },
+  "GJR_t": {
+   "brier": 0.07857067207695517,
+   "miscalibration": 0.002664805077209273,
+   "discrimination": 0.004543959989873447,
+   "uncertainty": 0.08044982698961935
+  },
+  "N_ens": {
+   "brier": 0.07782690913832532,
+   "miscalibration": 0.002850810707845139,
+   "discrimination": 0.005473728559139163,
+   "uncertainty": 0.08044982698961935
+  },
+  "NH_L_ens": {
+   "brier": 0.0775314233161449,
+   "miscalibration": 0.002453874674986159,
+   "discrimination": 0.005372278348460602,
+   "uncertainty": 0.08044982698961935
+  },
+  "NH_LR_ens": {
+   "brier": 0.07738216131716855,
+   "miscalibration": 0.0023583954576328753,
+   "discrimination": 0.005426061130083676,
+   "uncertainty": 0.08044982698961935
+  },
+  "T_ens": {
+   "brier": 0.07812992947691672,
+   "miscalibration": 0.003535245056377506,
+   "discrimination": 0.005855142569080138,
+   "uncertainty": 0.08044982698961935
+  },
+  "TH_L_ens": {
+   "brier": 0.07773796369453748,
+   "miscalibration": 0.003434604675433481,
+   "discrimination": 0.006146467970515351,
+   "uncertainty": 0.08044982698961935
+  },
+  "H1_ens": {
+   "brier": 0.0776965745469749,
+   "miscalibration": 0.002187634670112848,
+   "discrimination": 0.0049408871127572945,
+   "uncertainty": 0.08044982698961935
+  }
+ },
+ "tau0.10": {
+  "RATE": {
+   "brier": 0.12228469637551911,
+   "miscalibration": 0.0024276265634673028,
+   "discrimination": 0.0010868960095709868,
+   "uncertainty": 0.1209439658216228
+  },
+  "LOGIT": {
+   "brier": 0.11963720688214233,
+   "miscalibration": 0.006151947926697474,
+   "discrimination": 0.007458706866177944,
+   "uncertainty": 0.1209439658216228
+  },
+  "LGBM": {
+   "brier": 0.11723617787078335,
+   "miscalibration": 0.0029502367923489037,
+   "discrimination": 0.006658024743188357,
+   "uncertainty": 0.1209439658216228
+  },
+  "GARCH_t": {
+   "brier": 0.11977424731809898,
+   "miscalibration": 0.003864368168933971,
+   "discrimination": 0.005034086672457791,
+   "uncertainty": 0.1209439658216228
+  },
+  "GJR_t": {
+   "brier": 0.11905597630841998,
+   "miscalibration": 0.003909917342967001,
+   "discrimination": 0.005797906856169821,
+   "uncertainty": 0.1209439658216228
+  },
+  "N_ens": {
+   "brier": 0.11738844084908659,
+   "miscalibration": 0.003399376293880027,
+   "discrimination": 0.006954901266416236,
+   "uncertainty": 0.1209439658216228
+  },
+  "NH_L_ens": {
+   "brier": 0.11579920954104492,
+   "miscalibration": 0.00332448762433106,
+   "discrimination": 0.00846924390490894,
+   "uncertainty": 0.1209439658216228
+  },
+  "NH_LR_ens": {
+   "brier": 0.11582441833825252,
+   "miscalibration": 0.00317323118496389,
+   "discrimination": 0.008292778668334166,
+   "uncertainty": 0.1209439658216228
+  },
+  "T_ens": {
+   "brier": 0.11677958553702393,
+   "miscalibration": 0.0029714609783699636,
+   "discrimination": 0.007135841262968831,
+   "uncertainty": 0.1209439658216228
+  },
+  "TH_L_ens": {
+   "brier": 0.11589651129200715,
+   "miscalibration": 0.0034927005042772463,
+   "discrimination": 0.008540155033892896,
+   "uncertainty": 0.1209439658216228
+  },
+  "H1_ens": {
+   "brier": 0.11461552335398405,
+   "miscalibration": 0.0035610812776583484,
+   "discrimination": 0.009889523745297099,
+   "uncertainty": 0.1209439658216228
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "returns": "data/raw/longer_masi/zenodo_21879963/stocks/BOA.csv",
+  "n": 2213,
+  "train_end": 1641,
+  "step": 63,
+  "taus": {
+    "tau0.05": {
+      "u_L": 0.019968751,
+      "u_R": 0.019372839,
+      "event_rate_test": 0.08566433566433566,
+      "garch_crosscheck_max_abs_gap": 5.551115123125783e-17
+    },
+    "tau0.10": {
+      "u_L": 0.012279243,
+      "u_R": 0.012411865,
+      "event_rate_test": 0.1555944055944056,
+      "garch_crosscheck_max_abs_gap": 1.3877787807814457e-16
+    }
+  },
+  "arms": [
+    "N",
+    "NH_L",
+    "NH_LR",
+    "H1",
+    "T",
+    "TH_L"
+  ],
+  "test_start_date": "2020-01-02",
+  "variant": {},
+  "end_date": "2022-06-10"
+}

@@ -1,0 +1,31 @@
+{
+  "returns": "data/raw/longer_masi/zenodo_21879963/stocks/CIH.csv",
+  "n": 1969,
+  "train_end": 1463,
+  "step": 63,
+  "taus": {
+    "tau0.05": {
+      "u_L": 0.0304257064,
+      "u_R": 0.03264429939999995,
+      "event_rate_test": 0.043478260869565216,
+      "garch_crosscheck_max_abs_gap": 5.551115123125783e-17
+    },
+    "tau0.10": {
+      "u_L": 0.0222200482,
+      "u_R": 0.022469463199999998,
+      "event_rate_test": 0.08300395256916997,
+      "garch_crosscheck_max_abs_gap": 8.326672684688674e-17
+    }
+  },
+  "arms": [
+    "N",
+    "NH_L",
+    "NH_LR",
+    "H1",
+    "T",
+    "TH_L"
+  ],
+  "test_start_date": "2020-01-06",
+  "variant": {},
+  "end_date": "2022-06-10"
+}
