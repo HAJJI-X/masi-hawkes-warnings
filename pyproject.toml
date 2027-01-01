@@ -1,0 +1,11 @@
+[project]
+name = "masi-hawkes-warnings"
+version = "1.0.0"
+description = "Neural networks and Hawkes kernels for day-ahead extreme loss probabilities on the Moroccan stock market"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

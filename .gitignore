@@ -1,0 +1,8 @@
+data/raw/
+results/**/raw/
+*.npz
+*.npy
+*.log
+__pycache__/
+.pytest_cache/
+.venv/

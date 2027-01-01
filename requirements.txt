@@ -1,0 +1,14 @@
+# Exact environment of the runs for the paper (Python 3.12.3, NVIDIA driver 580.178.04).
+# Install torch from the CUDA 12.8 wheel index: pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+lightgbm==4.7.0
+scikit-learn==1.10.0
+arch==9.0.0
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+statsmodels==0.15.0
+openpyxl==3.1.5
+pyarrow==27.0.0
+matplotlib==3.11.2
+pytest
