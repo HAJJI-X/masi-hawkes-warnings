@@ -1,0 +1,32 @@
+{
+  "returns": "data/raw/intl_zenodo_18190364/indices/FTSE.csv",
+  "n": 5054,
+  "train_end": 3537,
+  "step": 63,
+  "taus": {
+    "tau0.05": {
+      "u_L": 0.01756151879252883,
+      "u_R": 0.016828066913894445,
+      "event_rate_test": 0.03691496374423204,
+      "garch_crosscheck_max_abs_gap": 1.3877787807814457e-16
+    },
+    "tau0.10": {
+      "u_L": 0.011746453060433381,
+      "u_R": 0.011485606140271899,
+      "event_rate_test": 0.07580751483190508,
+      "garch_crosscheck_max_abs_gap": 2.7755575615628914e-16
+    }
+  },
+  "arms": [
+    "N",
+    "NH_L",
+    "NH_LR",
+    "H1",
+    "T",
+    "TH_L"
+  ],
+  "test_start_date": "2020-01-03",
+  "variant": {},
+  "end_date": null,
+  "event": "raw"
+}

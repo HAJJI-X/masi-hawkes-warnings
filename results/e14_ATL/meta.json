@@ -1,0 +1,30 @@
+{
+  "returns": "data/raw/longer_masi/zenodo_21879963/stocks/ATL.csv",
+  "n": 3171,
+  "train_end": 2219,
+  "step": 63,
+  "taus": {
+    "tau0.05": {
+      "u_L": 1.8004520355504912,
+      "u_R": 1.872519246788848,
+      "event_rate_test": 0.05042016806722689
+    },
+    "tau0.10": {
+      "u_L": 1.2620059487331792,
+      "u_R": 1.343978357583089,
+      "event_rate_test": 0.10504201680672269
+    }
+  },
+  "arms": [
+    "N",
+    "NH_L",
+    "NH_LR",
+    "H1",
+    "T",
+    "TH_L"
+  ],
+  "test_start_date": "2022-06-10",
+  "variant": {},
+  "end_date": null,
+  "event": "vol"
+}

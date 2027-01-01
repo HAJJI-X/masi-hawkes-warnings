@@ -1,0 +1,32 @@
+{
+  "returns": "data/raw/intl_zenodo_18190364/indices/KS11.csv",
+  "n": 4930,
+  "train_end": 3451,
+  "step": 63,
+  "taus": {
+    "tau0.05": {
+      "u_L": 0.01858679624105264,
+      "u_R": 0.016962884863607197,
+      "event_rate_test": 0.05544286680189317,
+      "garch_crosscheck_max_abs_gap": 8.326672684688674e-17
+    },
+    "tau0.10": {
+      "u_L": 0.012755375084114284,
+      "u_R": 0.012299468362189536,
+      "event_rate_test": 0.10953346855983773,
+      "garch_crosscheck_max_abs_gap": 2.220446049250313e-16
+    }
+  },
+  "arms": [
+    "N",
+    "NH_L",
+    "NH_LR",
+    "H1",
+    "T",
+    "TH_L"
+  ],
+  "test_start_date": "2019-12-24",
+  "variant": {},
+  "end_date": null,
+  "event": "raw"
+}

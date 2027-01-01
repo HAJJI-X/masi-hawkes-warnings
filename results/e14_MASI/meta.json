@@ -1,0 +1,30 @@
+{
+  "returns": "data/raw/longer_masi/zenodo_21879963/masi_log_returns_candidate.csv",
+  "n": 3171,
+  "train_end": 2219,
+  "step": 63,
+  "taus": {
+    "tau0.05": {
+      "u_L": 1.742323488422432,
+      "u_R": 1.7887641864815216,
+      "event_rate_test": 0.04831932773109244
+    },
+    "tau0.10": {
+      "u_L": 1.2129099003778236,
+      "u_R": 1.3417543615152787,
+      "event_rate_test": 0.09033613445378151
+    }
+  },
+  "arms": [
+    "N",
+    "NH_L",
+    "NH_LR",
+    "H1",
+    "T",
+    "TH_L"
+  ],
+  "test_start_date": "2022-06-10",
+  "variant": {},
+  "end_date": null,
+  "event": "vol"
+}

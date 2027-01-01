@@ -1,0 +1,32 @@
+{
+  "returns": "data/raw/intl_zenodo_18190364/indices/IBEX.csv",
+  "n": 5110,
+  "train_end": 3577,
+  "step": 63,
+  "taus": {
+    "tau0.05": {
+      "u_L": 0.023164245499881275,
+      "u_R": 0.021343567337616737,
+      "event_rate_test": 0.03065883887801696,
+      "garch_crosscheck_max_abs_gap": 6.938893903907228e-17
+    },
+    "tau0.10": {
+      "u_L": 0.015766028969853706,
+      "u_R": 0.01579779379011832,
+      "event_rate_test": 0.06979778212654925,
+      "garch_crosscheck_max_abs_gap": 1.8041124150158794e-16
+    }
+  },
+  "arms": [
+    "N",
+    "NH_L",
+    "NH_LR",
+    "H1",
+    "T",
+    "TH_L"
+  ],
+  "test_start_date": "2020-01-13",
+  "variant": {},
+  "end_date": null,
+  "event": "raw"
+}

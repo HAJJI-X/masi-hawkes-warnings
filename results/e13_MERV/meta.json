@@ -1,0 +1,32 @@
+{
+  "returns": "data/raw/intl_zenodo_18190364/indices/MERV.csv",
+  "n": 4874,
+  "train_end": 3411,
+  "step": 63,
+  "taus": {
+    "tau0.05": {
+      "u_L": 0.03333963633841108,
+      "u_R": 0.033410210794305506,
+      "event_rate_test": 0.08270676691729323,
+      "garch_crosscheck_max_abs_gap": 7.632783294297951e-17
+    },
+    "tau0.10": {
+      "u_L": 0.02257977213910145,
+      "u_R": 0.02387304059111095,
+      "event_rate_test": 0.14285714285714285,
+      "garch_crosscheck_max_abs_gap": 1.1102230246251565e-16
+    }
+  },
+  "arms": [
+    "N",
+    "NH_L",
+    "NH_LR",
+    "H1",
+    "T",
+    "TH_L"
+  ],
+  "test_start_date": "2020-01-06",
+  "variant": {},
+  "end_date": null,
+  "event": "raw"
+}

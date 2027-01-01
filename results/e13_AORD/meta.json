@@ -1,0 +1,32 @@
+{
+  "returns": "data/raw/intl_zenodo_18190364/indices/AORD.csv",
+  "n": 5058,
+  "train_end": 3540,
+  "step": 63,
+  "taus": {
+    "tau0.05": {
+      "u_L": 0.016424732412626052,
+      "u_R": 0.014841369900582798,
+      "event_rate_test": 0.04808959156785244,
+      "garch_crosscheck_max_abs_gap": 7.632783294297951e-17
+    },
+    "tau0.10": {
+      "u_L": 0.011778211448380914,
+      "u_R": 0.010931484184186678,
+      "event_rate_test": 0.08563899868247694,
+      "garch_crosscheck_max_abs_gap": 1.942890293094024e-16
+    }
+  },
+  "arms": [
+    "N",
+    "NH_L",
+    "NH_LR",
+    "H1",
+    "T",
+    "TH_L"
+  ],
+  "test_start_date": "2020-01-09",
+  "variant": {},
+  "end_date": null,
+  "event": "raw"
+}

@@ -1,0 +1,32 @@
+{
+  "returns": "data/raw/intl_zenodo_18190364/indices/FCHI.csv",
+  "n": 5116,
+  "train_end": 3581,
+  "step": 63,
+  "taus": {
+    "tau0.05": {
+      "u_L": 0.021591625533245562,
+      "u_R": 0.020015259284097198,
+      "event_rate_test": 0.03257328990228013,
+      "garch_crosscheck_max_abs_gap": 9.71445146547012e-17
+    },
+    "tau0.10": {
+      "u_L": 0.014808670276098113,
+      "u_R": 0.014507917349249055,
+      "event_rate_test": 0.07296416938110749,
+      "garch_crosscheck_max_abs_gap": 2.220446049250313e-16
+    }
+  },
+  "arms": [
+    "N",
+    "NH_L",
+    "NH_LR",
+    "H1",
+    "T",
+    "TH_L"
+  ],
+  "test_start_date": "2020-01-13",
+  "variant": {},
+  "end_date": null,
+  "event": "raw"
+}
